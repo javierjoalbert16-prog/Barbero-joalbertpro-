@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería JoalbertPro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #fff;
+            padding: 20px;
+        }
+        h1 {
+            color: #00d4ff;
+            text-align: center;
+        }
+        .card {
+            background: #222;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        a {
+            color: #00d4ff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Barbería JoalbertPro 💈</h1>
+
+    <div class="card">
+        <h2>📍 Ubicación</h2>
+        <p>Vargas 2051, Calama Centro</p>
+        <a href="https://maps.app.goo.gl/gFfMt7zZ4j6z9H1s6" target="_blank">Ver en Google Maps</a>
+    </div>
+
+    <div class="card">
+        <h2>💬 WhatsApp</h2>
+        <a href="https://wa.me/56945019215" target="_blank">Agendar cita aquí</a>
+    </div>
+
+    <div class="card">
+        <h2>💈 Servicios</h2>
+        <p>Corte: desde $10.000</p>
+        <p>Tinte: desde $60.000</p>
+        <p>Ondulación permanente + corte: desde $40.000</p>
+    </div>
+</body>
+</html>
